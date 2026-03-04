@@ -1,7 +1,7 @@
 
 import { SafeAreaView, StyleSheet } from 'react-native';
-import { WebView } from 'react-native-webview';
-
+//safe area in my code appear with line on it but its work
+import { WebView } from 'react-native-webview'; 
 export default function App() {
   return (
     <SafeAreaView style={styles.container}>
@@ -12,11 +12,9 @@ export default function App() {
     </SafeAreaView>
   );
 }
-
 const styles = StyleSheet.create({
   container: {
-    flex: 1,
-  },
+    flex: 1, },
   webview: {
     flex: 1,
   },
